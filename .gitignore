@@ -1,0 +1,14 @@
+# Dependency folders (These are huge, don't upload them)
+node_modules/
+
+# Local environment variables (This has your secret key!)
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
