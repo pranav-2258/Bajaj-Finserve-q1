@@ -1,5 +1,6 @@
-console.log("Your API Key starts with:", process.env.GEMINI_API_KEY?.substring(0, 7));
 require('dotenv').config();
+console.log("Your API Key starts with:", process.env.GEMINI_API_KEY?.substring(0, 7));
+
 const express = require('express');
 const cors = require('cors');
 const { GoogleGenerativeAI } = require("@google/generative-ai");
@@ -72,7 +73,7 @@ app.post('/bfhl', async (req, res) => {
                 result = input.reduce(gcd);
                 break;
             case 'AI':
-                const model = genAI.getGenerativeModel({ model: "gemini-3-flash-preview" });
+                const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
                 const prompt = `Answer in exactly one single word: ${input}`;
                 const aiRes = await model.generateContent(prompt);
                 result = aiRes.response.text().trim().replace(/[^\w]/g, '');
