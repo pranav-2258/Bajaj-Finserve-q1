@@ -1,3 +1,4 @@
+console.log("Your API Key starts with:", process.env.GEMINI_API_KEY?.substring(0, 7));
 require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
